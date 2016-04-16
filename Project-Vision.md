@@ -1,4 +1,5 @@
-1.	Executive Summary
+# 1.	Executive Summary
+        The project's aim is to help students at Swinburne University of Technology with the units they are enrolled into.To  aid the students at  
 
 2.	Problem: The business problem that is being addressed and the value to your organization of doing so. 
 3.	Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
@@ -14,4 +15,3 @@
  c.	communication plans
  d.	escalation procedures, and
  e.	governance strategy.
-
