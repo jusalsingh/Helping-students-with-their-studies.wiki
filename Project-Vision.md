@@ -28,6 +28,13 @@
 Overall in order to avoid most, if not all of these project risks, the team needs to have extremely sturdy communication abilities at their disposal. Constant contact between each member, informing each other of their progress and completed tasks in order to keep up to date and within the time frame of the project.
 
 
+## 8. project Assumptions
+
+## 9. Software Development Process
+
+## 10. Other project Details
+### Team Makeup
+- 
 
 
 
