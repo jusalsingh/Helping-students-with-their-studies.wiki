@@ -25,7 +25,7 @@
 **Communication:** Communication is one of the biggest risks. If correct measures are not taken to keep in touch with the team on a regular basis, it is extremely easy to fail tasks that have been assigned to individuals.
 
 ### General Mitigation strategy
-- Overall in order to avoid most, if not all of these project risks, the team needs to have extremely sturdy communication abilities at their disposal. Constant contact between each member, informing each other of their progress and completed tasks in order to keep up to date and within the time frame of the project.
+Overall in order to avoid most, if not all of these project risks, the team needs to have extremely sturdy communication abilities at their disposal. Constant contact between each member, informing each other of their progress and completed tasks in order to keep up to date and within the time frame of the project.
 
 
 
