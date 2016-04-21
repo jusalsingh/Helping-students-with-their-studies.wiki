@@ -7,8 +7,36 @@ In order to aid students with their studies at Swinburne University of Technolog
 Our software's architecture will use Object Oriented Programming paradigm . Object Oriented programming is one of the most widely paradigm. It uses classes and inheritance to define many of the functions and procedures we require for our program. For a class defined we can create an object to to use the methods defined under that class. Inheritance can be used to create a child class from a parent class which shares the characteristics of the parent class. 
 
 Imperative programming although one of the oldest styles of programming needs to be used with Object Oriented programming to solve problems. Imperative programming by its own will require the programmer to more variables compared to when using Object Oriented programming. This will increase the data being used on the RAM. Imperative programming will also consume more data as the project grows in size.
-# 4.	Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
-# 5.	Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project. 
+
+# 4.	Scope/initial requirements: 
+As the project—‘Helping students with their studies’ refers to develop a    booking system that can let students who have difficulty in their study post their issues online and let other staff or students help, then the system could also record the data including the rating of help. And the project mainly have the university staff and students as stakeholders, including testing participates who will use the system we deliver and give feedback for further improvement during the system testing period. We suggest the participants to be IT students in Swinburne since they have enough professional skills to give us specific feedback. However, the end users would be students, so achieving their satisfactory will be our priority. In conclusion, this indicates a clear scope of the project and what requirements the team should meet and achieve.
+
+Functional
+
+1.user-friendly user interface(register or login,history)
+
+2.database for store and record booking information or the rating of help
+
+Non-functional
+
+1.Reliability 
+
+      The system should be reliable and sustainable for students or staff.
+
+2. Performance 
+
+      The system should provide effective and efficient service,while meeting all requirements of users. 
+
+3. User friendliness
+
+      The user interface of the system should be easily usable by non-experts, it means the system should reflect as closely as possible to the way students are used or managed.
+
+4. Flexibility
+
+      All operations on the system should be flexible and dynamically. 
+
+# 5.	Cost estimation & Funding strategy
+ 
 * 6.	Release plan:The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 
 ## 7. Risk and Mitigation
