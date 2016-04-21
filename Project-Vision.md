@@ -1,5 +1,5 @@
 # 1.	Executive Summary
-The project's aim is to help students at Swinburne University of Technology with the units they are enrolled into.To  aid the students at  
+The project's aim is to help students at Swinburne University of Technology with the units they are enrolled into.To achieve this goal our group has decided to create a software which will allow students to schedule appointments with tutors. Tutor
 
 # 2.	Problem: The business problem that is being addressed and the value to your organization of doing so. 
 # 3.	Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
@@ -35,7 +35,6 @@ Overall in order to avoid most, if not all of these project risks, the team need
 ## 10. Other project Details
 ### Team Makeup
 - 
-
 
 
 
