@@ -12,7 +12,7 @@ Non-functional
 
       The system should be reliable and sustainable for students or staff.
 
-2. Performance
+2. Performance 
 
       The system should provide effective and efficient service,while meeting all requirements of users. 
 
