@@ -3,7 +3,10 @@ The project's aim is to help students at Swinburne University of Technology with
 
 # 2.	Problem: The business problem that is being addressed and the value to your organization of doing so. 
 In order to aid students with their studies at Swinburne University of Technology our group has decided to create a software which will allow students to schedule appointments with tutors. Our solution will be able to help students achieve good grades by helping them receive assistance for their queries for the units they are enrolled into. Tutors on the other hand will be notified of the number of students requiring help and the different issues they are facing.They will also be able to allocate appointments depending on the tutor's available timings and priority of the students' query. 
-# 3.	Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
+# 3.	Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
+Our software's architecture will use Object Oriented Programming paradigm . Object Oriented programming is one of the most widely paradigm. It uses classes and inheritance to define many of the functions and procedures we require for our program. For a class defined we can create an object to to use the methods defined under that class. Inheritance can be used to create a child class from a parent class which shares the characteristics of the parent class. 
+
+Imperative programming although one of the oldest styles of programming needs to be used with Object Oriented programming to solve problems. Imperative programming by its own will require the programmer to more variables compared to when using Object Oriented programming. This will increase the data being used on the RAM. Imperative programming will also consume more data as the project grows in size.
 # 4.	Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
 # 5.	Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project. 
 * 6.	Release plan:The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
@@ -36,6 +39,5 @@ Overall in order to avoid most, if not all of these project risks, the team need
 ## 10. Other project Details
 ### Team Makeup
 - 
-
 
 
