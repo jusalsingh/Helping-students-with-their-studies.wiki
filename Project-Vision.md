@@ -3,12 +3,12 @@ The project's aim is to help students at Swinburne University of Technology with
 
 # 2.	Problem: The business problem that is being addressed and the value to your organization of doing so. 
 In order to aid students with their studies at Swinburne University of Technology our group has decided to create a software which will allow students to schedule appointments with tutors. Our solution will be able to help students achieve good grades by helping them receive assistance for their queries for the units they are enrolled into. Tutors on the other hand will be notified of the number of students requiring help and the different issues they are facing.They will also be able to allocate appointments depending on the tutor's available timings and priority of the students' query. 
-# 3.	Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
+# 3.Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
 Our software's architecture will use Object Oriented Programming paradigm . Object Oriented programming is one of the most widely paradigm. It uses classes and inheritance to define many of the functions and procedures we require for our program. For a class defined we can create an object to to use the methods defined under that class. Inheritance can be used to create a child class from a parent class which shares the characteristics of the parent class. 
 
 Imperative programming although one of the oldest styles of programming needs to be used with Object Oriented programming to solve problems. Imperative programming by its own will require the programmer to more variables compared to when using Object Oriented programming. This will increase the data being used on the RAM. Imperative programming will also consume more data as the project grows in size.
 
-# 4.	Scope/initial requirements: 
+# 4.Scope/initial requirements: 
 As the project—‘Helping students with their studies’ refers to develop a    booking system that can let students who have difficulty in their study post their issues online and let other staff or students help, then the system could also record the data including the rating of help. And the project mainly have the university staff and students as stakeholders, including testing participates who will use the system we deliver and give feedback for further improvement during the system testing period. We suggest the participants to be IT students in Swinburne since they have enough professional skills to give us specific feedback. However, the end users would be students, so achieving their satisfactory will be our priority. In conclusion, this indicates a clear scope of the project and what requirements the team should meet and achieve.
 
 Functional
@@ -35,16 +35,18 @@ Non-functional
 
       All operations on the system should be flexible and dynamically. 
 
-# 5.	Cost estimation & Funding strategy
+# 5.Cost estimation & Funding strategy
 Hardware and software costs: the development team could utilize the university's, so these could be cost not much even some part could be free.
+
 Training costs
+
 Effort costs(dominant factor in most projects)
 * salaries of developers involved in the project, including personal cost(rate per hour/each member)
 * cost of related infrastructure and working environment
 * cost of networking and communications
 * cost of shared facilities(e.g library,etc)  
  
-* 6.	Release plan:The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
+## 6.Release plan
 
 ## 7. Risk and Mitigation
 
