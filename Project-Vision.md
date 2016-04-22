@@ -39,11 +39,9 @@ Non-functional
 Cost estimation
 
 Hardware and software costs
-
 the development team could utilize the university's resources, so these could be cost not much even some part could be free.
 
 Training costs
-
 Effort costs(dominant factor in most projects)
 * salaries of developers involved in the project, including personal cost(rate per hour/each member)
 * cost of related infrastructure and working environment
