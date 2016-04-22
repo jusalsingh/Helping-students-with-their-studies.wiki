@@ -36,6 +36,13 @@ Non-functional
       All operations on the system should be flexible and dynamically. 
 
 # 5.	Cost estimation & Funding strategy
+Hardware and software costs: the development team could utilize the university's, so these could be cost not much even some part could be free.
+Training costs
+Effort costs(dominant factor in most projects)
+* salaries of developers involved in the project, including personal cost(rate per hour/each member)
+* cost of related infrastructure and working environment
+* cost of networking and communications
+* cost of shared facilities(e.g library,etc)  
  
 * 6.	Release plan:The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 
@@ -67,5 +74,4 @@ Overall in order to avoid most, if not all of these project risks, the team need
 ## 10. Other project Details
 ### Team Makeup
 - 
-
 
