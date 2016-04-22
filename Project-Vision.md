@@ -36,7 +36,9 @@ Non-functional
       All operations on the system should be flexible and dynamically. 
 
 # 5.Cost estimation & Funding strategy
-Hardware and software costs: the development team could utilize the university's, so these could be cost not much even some part could be free.
+Cost estimation
+Hardware and software costs
+the development team could utilize the university's resources, so these could be cost not much even some part could be free.
 
 Training costs
 
