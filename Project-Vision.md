@@ -53,7 +53,7 @@ Effort costs(dominant factor in most projects)
 **Funding Strategy**
  
 ## 6.Release plan
-![](desktop/1.png)
+
 ## 7. Risk and Mitigation
 
 **Technical Risks:** One of the biggest risks in the project comes down to the technical ability of the individual. This can be overlooked in the project and therefore cause delays and not meet the deadline of the project.
