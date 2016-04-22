@@ -37,7 +37,9 @@ Non-functional
 
 # 5.Cost estimation & Funding strategy
 Cost estimation
+
 Hardware and software costs
+
 the development team could utilize the university's resources, so these could be cost not much even some part could be free.
 
 Training costs
