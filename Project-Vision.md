@@ -91,4 +91,24 @@ To design a program that allows a student to request help from available teacher
 
 ## 10. Other project Details
 ### Team Makeup
-- 
+-	The team is made up of 3 personnel to work on the project
+-	Visual Studio has been decided to use for the coding/programming aspect of the project
+-	GitHub is the tool used for version control
+-	Trello will be used to track our movement and tasks that have been assigned to each member
+-	Slack is what has been decided to use for communication purposes and notification of any changes on the other tools we are using
+-	Toggl is also being used for the timing of our meting minutes
+
+As for other equipment, obviously includes: Laptops /computers, Mobile devices for communication, pen and paper for hand written specifications.
+Time needed for each task is something that will be allocated by the individuals in the group, cannot be determined at this stage, is determined progressively through the project.
+
+### Budget constraints
+There is no need for any further purchases of equipment of programs that is not already at our disposal. Only constraint is time.
+
+### Communication Plans
+As mentioned in the team makeup and tools section of our wiki. Communication plans include the use of slack for anything related to the project to be discussed over.
+
+### Escalation Procedures
+For this specific project, our escalation plan would include the prioritizing of any task that is of greater importance than another and is at risk of not meeting the deadline. The whole team would put effort in to completing that task if required in order to finish in a timely manner and meet as many of the requirements for the task if not all.
+
+### Governance strategy
+Although there is an assigned team leader within the group, our method of keeping all our actions in control is to keep each other in check on a regular basis. A strategy that allows us all to be aware of the project and be up to date, not allowing us to lose record of tasks that need to be completed. This system allows us monitor our actions and not rely on any one person to keep the members in check in case they fail to do so. This denies any chance of losing control of what needs to be done from the get go.
