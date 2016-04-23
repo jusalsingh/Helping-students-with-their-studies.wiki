@@ -52,7 +52,7 @@ Effort costs(dominant factor in most projects)
 
 **Funding Strategy**
 
-The project team could collect the funding from some related organization,but as this project is a small development project for the university base, so this is not necessary and practical.However as the team will develop the system for university's students, so some related free university resource can be utilized in the project's construction phase,Or we can reduce the cost in different aspects.
+The project team could collect the funding from some related organization or open-source solutions,but as this project is a small development project for the university base, so this is not necessary and practical.However as the team will develop the system for university's students, so some related free university resource can be utilized in the project's construction phase,Or we can reduce the cost in different aspects.
 
 1.Correctly identify costs in the planning phase. 
 
