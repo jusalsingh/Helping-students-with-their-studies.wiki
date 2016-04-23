@@ -51,7 +51,17 @@ Effort costs(dominant factor in most projects)
 * cost of shared facilities(e.g library,etc)  
 
 **Funding Strategy**
- 
+
+The project team could collect the funding from some related organization,but as this project is a small development project for the university base, so this is not necessary and practical.However as the team will develop the system for university's students, so some related free university resource can be utilized in the project's construction phase,Or we can reduce the cost in different aspects.
+
+1.Correctly identify costs in the planning phase. 
+
+The planning process is, in many ways, based on guesswork. The team will be able to get the project done the way they want it done and at a certain cost. Accurately identifying costs is critical to avoiding unexpected cost. the team need to consider this for the whole project process.
+
+2.Effectively manage related human resources. 
+
+Find ways to make sure that the project team and anyone working on the project are working efficiently. Audit hours, and be ready for things like planned vacations and other contingencies.  
+
 ## 6.Release plan
 
 ## 7. Risk and Mitigation
