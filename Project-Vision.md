@@ -81,6 +81,13 @@ To design a program that allows a student to request help from available teacher
 
 
 ## 9. Software Development Process
+1. Create a project vision which will set the backlog of the overall scope.
+1. Select the appropriate tools we think will be required to complete the software side of the project
+1. Discuss what the program will do and what needs to be done
+1. Plan and design the code to be implemented (Pseudo code, UML) of the different classes and main.
+1. Continue refining the project to meet requirements
+1. Complete the implementation and any associated reports
+
 
 ## 10. Other project Details
 ### Team Makeup
