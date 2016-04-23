@@ -76,6 +76,9 @@ Overall in order to avoid most, if not all of these project risks, the team need
 
 
 ## 8. project Assumptions
+In reference to the project we have decided to undertake as a group, assumptions as to how the program would work are as follows: 
+To design a program that allows a student to request help from available teachers for their specific work they require help for. You’d expect the program to take in the students request for help and at this stage provde them with available times in which a teacher can reply to the request with an allocation of time. Assuming the software goes as we plan, it will be a very effective method of communicating indirectly between teachers and students depending on the availabilities of the teachers upon student requests.
+
 
 ## 9. Software Development Process
 
